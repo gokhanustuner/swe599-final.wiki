@@ -5,6 +5,7 @@ This project is a Mobile Device Management project, in which I benefit from [And
 The project is planned to have some capability of managing Android mobile devices. There are some features being planned to develop, which employ some models, such as Application Users, Enterprises, Enterprise Users, Devices, Policies, Device Inventory, Application Deployment (if feasible), features.
 
 ## Stages of Engineering
+* Inception of the state-of-art
 * Definition of functional requirements
 * Definition of system actors and their goals
 * Definition of brief-format use-cases
