@@ -19,3 +19,4 @@
 1. Default **Policy** shall be applied to **Devices** enrolled.
 1. **Application User** shall be able to create **Enrollment Tokens**.
 1. **Application User** shall be able to share **Enrollment Tokens** with **Device Users** via email.
+1. **Device Users** shall be able to complete the **Enrollment** via **Android Device Management** application.
