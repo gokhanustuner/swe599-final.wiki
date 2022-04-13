@@ -1,5 +1,3 @@
-# Static Class Diagram
-
 **!!!Please download the image below to see the details, as the diagram is large!!!**
 ![uml3](https://user-images.githubusercontent.com/1201548/163277758-2b1a1d25-17ec-4ba8-b6c8-566cfce89cf0.png)
 
