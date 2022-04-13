@@ -11,6 +11,7 @@
 1. An **Enterprise** shall have zero or more **Policies**.
 1. **Application User** shall be able to create **Policy**.
 1. **Application User** shall be able to update **Policy**.
+1. **Application User** shall be able to delete **Policy**.
 1. **Application User** shall be able to apply **Policies** to **Devices**.
 1. A **Policy** shall be applied to one or more **Devices**.
 1. A **Device** shall be able to have exactly one **Policy** at any given time.
@@ -20,3 +21,8 @@
 1. **Application User** shall be able to create **Enrollment Tokens**.
 1. **Application User** shall be able to share **Enrollment Tokens** with **Device Users** via email.
 1. **Device Users** shall be able to complete the **Enrollment** via **Android Device Management** application.
+1. **Device User** shall have one or more **Devices**.
+1. **Enterprise** shall have zero or more **Devices**.
+1. **Application User** shall be able to list **Devices** in **Device Inventory**.
+1. **Application User** shall be able to see **Device** details.
+1. **Application User** shall be able to delete **Device**.
