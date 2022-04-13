@@ -1,12 +1,12 @@
-## Welcome to the SWE599 FINAL PROJECT wiki!
+# Welcome to the SWE599 FINAL PROJECT wiki!
 This project is a Mobile Device Management project, in which I benefit from [Android Management API](https://developers.google.com/android/management).
 
-## Further Details Regarding the Project
+# Further Details Regarding the Project
 The project is planned to have some capability of managing Android mobile devices. There are some features being planned to develop, which employ some models, such as Application Users, Enterprises, Device Users, Devices, Policies, Device Inventory, Application Deployment (if feasible), features.
 
 The main target is to complete the project, working iteratively from requirements to implementation in an Agile UP.
 
-## Stages of Engineering
+# Engineering Stages
 * Inception of the state-of-art
 * Definition of functional requirements
 * Definition of system actors and their goals
