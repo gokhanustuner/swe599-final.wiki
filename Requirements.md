@@ -10,9 +10,12 @@
 1. When the **Application User** deletes the **Enterprise**, all assets related to the **Enterprise** shall be deleted.
 1. An **Enterprise** shall have zero or more **Policies**.
 1. **Application User** shall be able to create **Policy**.
+1. **Application User** shall be able to update **Policy**.
 1. **Application User** shall be able to apply **Policies** to **Devices**.
 1. A **Policy** shall be applied to one or more **Devices**.
 1. A **Device** shall be able to have exactly one **Policy** at any given time.
 1. **Application User** shall be able to change the **Policy** of any **Device**.
 1. **Application User** shall create a default **Policy**.
 1. Default **Policy** shall be applied to **Devices** enrolled.
+1. **Application User** shall be able to create **Enrollment Tokens**.
+1. **Application User** shall be able to share **Enrollment Tokens** with **Device Users** via email.
