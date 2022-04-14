@@ -9,7 +9,7 @@ The application will service towards personally-owned devices, in which Device U
 The main target is to complete the project, working iteratively from requirements to implementation in an Agile UP.
 
 # Engineering Stages
-* Inception of the state-of-art
+* Inspection of the state-of-art
 * Definition of functional requirements
 * Definition of system actors and their goals
 * Definition of brief-format use-cases
