@@ -10,6 +10,7 @@ The main target is to complete the project, working iteratively from requirement
 
 # Engineering Stages
 * Inspection of the state-of-art
+* Understanding the domain
 * Definition of functional requirements
 * Definition of system actors and their goals
 * Definition of brief-format use-cases
